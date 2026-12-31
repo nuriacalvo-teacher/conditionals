@@ -150,7 +150,7 @@
       <div class="text-center space-y-3">
         <span class="px-4 py-1.5 bg-emerald-500/20 text-emerald-300 rounded-full text-xs md:text-sm font-extrabold uppercase tracking-widest border border-emerald-500/30">Student Portal</span>
         <h2 class="text-3xl md:text-5xl font-black text-white">Master Conditionals &amp; Wishes! 🇬🇧</h2>
-        <p class="text-slate-300 text-base md:text-xl"><strong>9 modules</strong> of conditionals and wishes (zero, first, second, third and mixed conditionals, unless, in case, I wish, if only, I'd rather…), each one with <strong>3 levels</strong>: choose the right option, fill in the gaps and write whole sentences in English.</p>
+        <p class="text-slate-300 text-base md:text-xl"><strong>9 modules</strong> of conditionals and wishes (zero, first, second, third and mixed conditionals, unless, in case, I wish, if only, I'd rather…), each one with <strong>3 levels</strong>: choose the right option, fill in the gaps and write whole sentences in English. There is also an <strong>optional advanced module</strong> (C1–C2).</p>
       </div>
 
       <form id="regForm" onsubmit="handleRegistration(event)" class="bg-slate-900/95 border-2 border-slate-800 p-6 md:p-10 rounded-3xl shadow-2xl space-y-5">
@@ -371,7 +371,7 @@
   </footer>
   <script>
     /* ============================================================
-       CONTENIDO · 8 módulos × 3 niveles
+       CONTENIDO · 9 módulos × 3 niveles + 1 opcional (C1-C2)
        Cada módulo trae: teoría, 10 de opción múltiple, 10 de huecos
        y 10 de traducción.
        En las traducciones, [a|b|c] dentro de una respuesta significa
@@ -436,7 +436,7 @@
         gaps: [
           { text: "If you ___ blue and yellow, you get green.", hint: "mix", answers: ["mix"], x: "Zero conditional: present simple." },
           { text: "If it ___ sunny tomorrow, we'll have a picnic.", hint: "be", answers: ["is"], x: "If + presente (no will be)." },
-          { text: "If you eat all that cake, you ___ sick.", hint: "feel", answers: ["will feel"], x: "Resultado: will + infinitivo." },
+          { text: "If you eat all that cake, you ___ sick.", hint: "feel", answers: ["will feel", "might feel", "may feel", "could feel", "are going to feel", "will be"], x: "Resultado: will + infinitivo." },
           { text: "I'll lend you the book when I ___ it.", hint: "finish", answers: ["finish", "have finished"], x: "When + presente para el futuro." },
           { text: "If you're cold, ___ the window.", hint: "close · imperative", answers: ["close", "shut"], x: "Imperativo: close the window." },
           { text: "What ___ you do if they don't come?", hint: "will", answers: ["will"], x: "Resultado en futuro: What will you do…?" },
@@ -452,15 +452,15 @@
             x: "Verdad general: present + present." },
           { es: "Si llueve mañana, nos quedaremos en casa.", verb: "(first conditional)", en: "If it rains tomorrow, we will stay at home.",
             alts: ["We'll stay home if it rains tomorrow."],
-            pat: ["If it rains tomorrow we will (stay at home|stay home|stay in)", "We will (stay at home|stay home|stay in) if it rains tomorrow"],
+            pat: ["If it rains tomorrow we will (stay at home|stay home|stay in)", "We will (stay at home|stay home|stay in) if it rains tomorrow", "If it rains tomorrow we are going to (stay at home|stay home|stay in)"],
             x: "If + present, will + infinitivo." },
           { es: "Si estudias, aprobarás.", verb: "(first conditional)", en: "If you study, you will pass.",
             alts: ["You'll pass the exam if you study."],
-            pat: ["If you study you will pass [the @exam]", "You will pass [the @exam] if you study"],
+            pat: ["If you study you will pass [the @exam]", "You will pass [the @exam] if you study", "If you (study|work hard|study hard) you (will|are going to) pass [the @exam]"],
             x: "Nunca will detrás de if." },
           { es: "Te llamaré en cuanto llegue.", verb: "(time clause)", en: "I will call you as soon as I arrive.",
             alts: ["I'll phone you as soon as I get there."],
-            pat: ["I will (call|phone|ring) you (as soon as|when) I (arrive|get there|get home|get back)", "(As soon as|When) I (arrive|get there|get home|get back) I will (call|phone|ring) you"],
+            pat: ["I will (call|phone|ring) you (as soon as|when) I (arrive|get there|get home|get back)", "(As soon as|When) I (arrive|get there|get home|get back) I will (call|phone|ring) you", "I will (call|phone|ring) you (as soon as|when) I (get in|get here|have arrived)", "I will give you a (call|ring) (as soon as|when) I (arrive|get there|get home|get back)"],
             x: "As soon as + presente." },
           { es: "Si ves a Ana, dile que me llame.", verb: "(first conditional)", en: "If you see Ana, tell her to call me.",
             alts: ["Tell Ana to phone me if you see her."],
@@ -468,7 +468,7 @@
             x: "If + presente, imperativo." },
           { es: "¿Qué harás si pierdes el autobús?", verb: "(first conditional)", en: "What will you do if you miss the bus?",
             alts: ["If you miss the bus, what will you do?"],
-            pat: ["What will you do if you miss the bus", "If you miss the bus what will you do"],
+            pat: ["What will you do if you miss the bus", "If you miss the bus what will you do", "What (will|are) you (do|going to do) if you miss the bus"],
             x: "Perder un transporte = miss." },
           { es: "¿Me llamarás si necesitas ayuda?", verb: "(first conditional)", en: "Will you call me if you need help?",
             alts: ["Will you phone me if you need any help?"],
@@ -480,7 +480,7 @@
             x: "Verdad general: present + present." },
           { es: "Si no te das prisa, perderás el tren.", verb: "(first conditional)", en: "If you don't hurry, you will miss the train.",
             alts: ["You'll miss the train unless you hurry."],
-            pat: ["If you do not hurry [up] you will miss the train", "You will miss the train if you do not hurry [up]", "Unless you hurry [up] you will miss the train", "You will miss the train unless you hurry [up]"],
+            pat: ["If you do not hurry [up] you will miss the train", "You will miss the train if you do not hurry [up]", "Unless you hurry [up] you will miss the train", "You will miss the train unless you hurry [up]", "If you do not hurry [up] you are going to miss the train"],
             x: "If + don't + infinitivo, will." },
           { es: "Si las plantas no reciben agua, mueren.", verb: "(zero conditional)", en: "If plants don't get water, they die.",
             alts: ["Plants die if they don't get water."],
@@ -552,7 +552,7 @@
         tr: [
           { es: "Si tuviera más tiempo, aprendería a tocar el piano.", verb: "(second conditional)", en: "If I had more time, I would learn to play the piano.",
             alts: ["I'd learn to play the piano if I had more time."],
-            pat: ["If I had more time I would learn (to play|how to play) the piano", "I would learn (to play|how to play) the piano if I had more time"],
+            pat: ["If I had more time I would learn (to play|how to play) the piano", "I would learn (to play|how to play) the piano if I had more time", "If I had more time I would learn (to play|how to play) the piano", "If he had more time he would learn (to play|how to play) the piano", "If she had more time she would learn (to play|how to play) the piano", "I would learn (to play|how to play) the piano if I had more time", "He would learn (to play|how to play) the piano if he had more time", "She would learn (to play|how to play) the piano if she had more time"],
             x: "If + past simple, would + infinitivo." },
           { es: "Yo que tú, iría al médico.", verb: "(second conditional)", en: "If I were you, I would go to the doctor.",
             alts: ["I'd see a doctor if I were you."],
@@ -568,7 +568,7 @@
             x: "If + were, would + infinitivo." },
           { es: "Si supiera la respuesta, te la diría.", verb: "(second conditional)", en: "If I knew the answer, I would tell you.",
             alts: ["I'd tell you the answer if I knew it."],
-            pat: ["If I knew the answer I would tell you [it]", "I would tell you [it] if I knew the answer", "I would tell you the answer if I knew it"],
+            pat: ["If I knew the answer I would tell you [it]", "I would tell you [it] if I knew the answer", "I would tell you the answer if I knew it", "If I knew the answer I would tell you [it]", "If he knew the answer he would tell you [it]", "If she knew the answer she would tell you [it]", "I would tell you [the answer] if I knew it", "He would tell you [the answer] if he knew it", "She would tell you [the answer] if she knew it"],
             x: "Saber = know → knew." },
           { es: "¿Qué harías si ganaras la lotería?", verb: "(second conditional)", en: "What would you do if you won the lottery?",
             alts: ["If you won the lottery, what would you do?"],
@@ -584,7 +584,7 @@
             x: "Would you…? + if + past simple." },
           { es: "Si no estuviera tan cansado, saldría contigo.", verb: "(second conditional)", en: "If I weren't so tired, I would go out with you.",
             alts: ["I'd come out with you if I wasn't so tired."],
-            pat: ["If I (were not|was not) so tired I would (go out|come out|come) with you", "I would (go out|come out|come) with you if I (were not|was not) so tired"],
+            pat: ["If I (were not|was not) so tired I would (go out|come out|come) with you", "I would (go out|come out|come) with you if I (were not|was not) so tired", "If I (were not|was not) so tired I would (go out|come out) with you", "If he (were not|was not) so tired he would (go out|come out) with you", "If she (were not|was not) so tired she would (go out|come out) with you", "I would (go out|come out) with you if I (were not|was not) so tired", "He would (go out|come out) with you if he (were not|was not) so tired", "She would (go out|come out) with you if she (were not|was not) so tired"],
             x: "If + weren't, would." },
           { es: "Yo que tú, no compraría ese coche.", verb: "(second conditional)", en: "If I were you, I wouldn't buy that car.",
             alts: ["I wouldn't buy that car if I were you."],
@@ -641,10 +641,10 @@
           { q: "If I ___ up late, I wouldn't have missed the bus.", options: ["hadn't got", "didn't get", "wouldn't have got", "haven't got"], x: "If + past perfect negativo." }
         ],
         gaps: [
-          { text: "If you had asked me, I ___ you.", hint: "help", answers: ["would have helped"], x: "Would have + participio." },
+          { text: "If you had asked me, I ___ you.", hint: "help", answers: ["would have helped", "could have helped", "might have helped"], x: "Would have + participio." },
           { text: "If he ___ the instructions, he would have known what to do.", hint: "read", answers: ["had read"], x: "If + past perfect." },
-          { text: "If we had taken a taxi, we ___ on time.", hint: "arrive", answers: ["would have arrived"], x: "Would have arrived." },
-          { text: "If I had seen you, I ___ hello.", hint: "say", answers: ["would have said"], x: "Would have said." },
+          { text: "If we had taken a taxi, we ___ on time.", hint: "arrive", answers: ["would have arrived", "could have arrived", "might have arrived"], x: "Would have arrived." },
+          { text: "If I had seen you, I ___ hello.", hint: "say", answers: ["would have said", "could have said", "might have said"], x: "Would have said." },
           { text: "She might have got the job if she ___ more experience.", hint: "have", answers: ["had had"], x: "Past perfect de have: had had." },
           { text: "What would you have done if you ___ in my place?", hint: "be", answers: ["had been"], x: "If + had been." },
           { text: "Would they have come if we ___ them?", hint: "invite", answers: ["had invited"], x: "If + past perfect." },
@@ -655,7 +655,7 @@
         tr: [
           { es: "Si lo hubiera sabido, te lo habría dicho.", verb: "(third conditional)", en: "If I had known, I would have told you.",
             alts: ["I'd have told you if I'd known."],
-            pat: ["If I had known [it|that|about it] I would have told you", "I would have told you if I had known [it|that|about it]"],
+            pat: ["If I had known [it|that|about it] I would have told you", "I would have told you if I had known [it|that|about it]", "If I had known [it|that|about it] I would have told you", "If he had known [it|that|about it] he would have told you", "If she had known [it|that|about it] she would have told you", "I would have told you if I had known [it|that|about it]", "He would have told you if he had known [it|that|about it]", "She would have told you if she had known [it|that|about it]"],
             x: "If + past perfect, would have + participio." },
           { es: "Si hubiéramos salido antes, habríamos cogido el tren.", verb: "(third conditional)", en: "If we had left earlier, we would have caught the train.",
             alts: ["We'd have caught the train if we'd left earlier."],
@@ -671,7 +671,7 @@
             x: "Could have + gone (no went)." },
           { es: "Si me hubieras invitado, habría ido a tu fiesta.", verb: "(third conditional)", en: "If you had invited me, I would have gone to your party.",
             alts: ["I would have come to your party if you had invited me."],
-            pat: ["If you had invited me I would have (gone|come) to your party", "I would have (gone|come) to your party if you had invited me"],
+            pat: ["If you had invited me I would have (gone|come) to your party", "I would have (gone|come) to your party if you had invited me", "If you had invited me I would have (gone|come) to the party", "If you had invited us I would have (gone|come) to your party"],
             x: "If + past perfect, would have + participio." },
           { es: "¿Qué habrías hecho si hubieras perdido el pasaporte?", verb: "(third conditional)", en: "What would you have done if you had lost your passport?",
             alts: ["If you had lost your passport, what would you have done?"],
@@ -679,11 +679,11 @@
             x: "What would you have done…?" },
           { es: "¿Habrías venido si te hubiera llamado?", verb: "(third conditional)", en: "Would you have come if I had called you?",
             alts: ["If I had phoned you, would you have come?"],
-            pat: ["Would you have come if I had (called|phoned|rung) you", "If I had (called|phoned|rung) you would you have come"],
+            pat: ["Would you have come if I had (called|phoned|rung) you", "If I had (called|phoned|rung) you would you have come", "Would you have come if (he|she) had (called|phoned|rung) you", "If (he|she) had (called|phoned|rung) you would you have come"],
             x: "Would you have + participio…?" },
           { es: "¿Te habrías enfadado si te lo hubiera dicho?", verb: "(third conditional)", en: "Would you have been angry if I had told you?",
             alts: ["Would you have got angry if I had told you?"],
-            pat: ["Would you have (been|got|gotten) (angry|annoyed|cross|upset) if I had told you", "If I had told you would you have (been|got|gotten) (angry|annoyed|cross|upset)"],
+            pat: ["Would you have (been|got|gotten) (angry|annoyed|cross|upset) if I had told you", "If I had told you would you have (been|got|gotten) (angry|annoyed|cross|upset)", "Would you have (been|got|gotten) (angry|annoyed|cross|upset|mad) if (I|he|she) had told you [about it]", "If (I|he|she) had told you would you have (been|got|gotten) (angry|annoyed|cross|upset|mad)"],
             x: "Would you have been…? + if + had told." },
           { es: "Si no hubieras gritado, el bebé no se habría despertado.", verb: "(third conditional)", en: "If you hadn't shouted, the baby wouldn't have woken up.",
             alts: ["The baby wouldn't have woken up if you hadn't shouted."],
@@ -691,7 +691,7 @@
             x: "Wake → woken (participio)." },
           { es: "Si me hubieras avisado, no habría venido.", verb: "(third conditional)", en: "If you had told me, I wouldn't have come.",
             alts: ["I wouldn't have come if you had warned me."],
-            pat: ["If you had (told|warned) me I would not have come", "I would not have come if you had (told|warned) me"],
+            pat: ["If you had (told|warned) me I would not have come", "I would not have come if you had (told|warned) me", "If you had let me know I would not have come", "I would not have come if you had let me know"],
             x: "Wouldn't have + come (participio)." }
         ]
       },
@@ -746,11 +746,11 @@
           { q: "If she weren't so busy, she ___ the party last night.", options: ["wouldn't have missed", "wouldn't miss", "didn't miss", "won't have missed"], x: "Resultado pasado (last night)." }
         ],
         gaps: [
-          { text: "If I had saved more money, I ___ a car now.", hint: "have", answers: ["would have", "could have"], x: "Resultado ahora: would have (= tendría)." },
-          { text: "If I had learnt French at school, I ___ French now.", hint: "speak", answers: ["would speak", "could speak"], x: "Resultado ahora: would speak." },
-          { text: "If she were more organised, she ___ the deadline last week.", hint: "meet", answers: ["would have met"], x: "Resultado pasado: would have met." },
-          { text: "If they had caught the earlier train, they ___ here now.", hint: "be", answers: ["would be"], x: "Resultado ahora: would be." },
-          { text: "If I were rich, I ___ that house you showed me yesterday.", hint: "buy", answers: ["would have bought"], x: "Resultado pasado: would have bought." },
+          { text: "If I had saved more money, I ___ a car now.", hint: "have", answers: ["would have", "could have", "might have"], x: "Resultado ahora: would have (= tendría)." },
+          { text: "If I had learnt French at school, I ___ French now.", hint: "speak", answers: ["would speak", "could speak", "might speak"], x: "Resultado ahora: would speak." },
+          { text: "If she were more organised, she ___ the deadline last week.", hint: "meet", answers: ["would have met", "could have met", "might have met"], x: "Resultado pasado: would have met." },
+          { text: "If they had caught the earlier train, they ___ here now.", hint: "be", answers: ["would be", "could be", "might be"], x: "Resultado ahora: would be." },
+          { text: "If I were rich, I ___ that house you showed me yesterday.", hint: "buy", answers: ["would have bought", "could have bought", "might have bought"], x: "Resultado pasado: would have bought." },
           { text: "Would you be a teacher now if you ___ a different degree?", hint: "study", answers: ["had studied"], x: "Condición pasada: had studied." },
           { text: "If you knew her better, ___ you have invited her to the wedding?", hint: "would", answers: ["would"], x: "Would you have invited…?" },
           { text: "Where ___ you be now if you had accepted that job in Dubai?", hint: "would", answers: ["would"], x: "Resultado ahora: would you be." },
@@ -760,7 +760,7 @@
         tr: [
           { es: "Si hubiera estudiado medicina, ahora sería médico.", verb: "(mixed conditional)", en: "If I had studied medicine, I would be a doctor now.",
             alts: ["I'd be a doctor now if I had studied medicine."],
-            pat: ["If I had studied medicine I would [now] be a doctor [now]", "[Now] I would be a doctor [now] if I had studied medicine"],
+            pat: ["If I had studied medicine I would [now] be a doctor [now]", "[Now] I would be a doctor [now] if I had studied medicine", "If I had studied medicine I would [now] be a doctor [now]", "If he had studied medicine he would [now] be a doctor [now]", "If she had studied medicine she would [now] be a doctor [now]", "I would be a doctor [now] if I had studied medicine", "He would be a doctor [now] if he had studied medicine", "She would be a doctor [now] if she had studied medicine"],
             x: "Pasado → presente: had studied + would be." },
           { es: "Si hubiéramos comprado esa casa, ahora seríamos ricos.", verb: "(mixed conditional)", en: "If we had bought that house, we would be rich now.",
             alts: ["We'd be rich now if we had bought that house."],
@@ -768,7 +768,7 @@
             x: "Pasado → presente." },
           { es: "Si fuera más alto, habría entrado en el equipo.", verb: "(mixed conditional)", en: "If I were taller, I would have got into the team.",
             alts: ["I would have made the team if I was taller."],
-            pat: ["If I (were|was|had been) taller I would have (got into|gotten into|made|joined|been in) the team", "I would have (got into|gotten into|made|joined|been in) the team if I (were|was|had been) taller"],
+            pat: ["If I (were|was|had been) taller I would have (got into|gotten into|made|joined|been in) the team", "I would have (got into|gotten into|made|joined|been in) the team if I (were|was|had been) taller", "If I (were|was|had been) taller I would have (got into|gotten into|made|joined|been in) the team", "If he (were|was|had been) taller he would have (got into|gotten into|made|joined|been in) the team", "If she (were|was|had been) taller she would have (got into|gotten into|made|joined|been in) the team", "I would have (got into|gotten into|made|joined|been in) the team if I (were|was|had been) taller", "He would have (got into|gotten into|made|joined|been in) the team if he (were|was|had been) taller", "She would have (got into|gotten into|made|joined|been in) the team if she (were|was|had been) taller"],
             x: "Presente permanente → pasado: were + would have." },
           { es: "Si hablara inglés, le habrían dado el trabajo.", verb: "(mixed conditional)", en: "If he spoke English, they would have given him the job.",
             alts: ["If she spoke English, she would have got the job."],
@@ -792,7 +792,7 @@
             x: "Presente permanente → pasado." },
           { es: "Si no hubiera comido tanto, ahora no me sentiría mal.", verb: "(mixed conditional)", en: "If I hadn't eaten so much, I wouldn't feel ill now.",
             alts: ["I wouldn't feel sick now if I hadn't eaten so much."],
-            pat: ["If I had not eaten so much I would not (feel|be feeling) (ill|sick|bad) [now]", "I would not (feel|be feeling) (ill|sick|bad) [now] if I had not eaten so much"],
+            pat: ["If I had not eaten so much I would not (feel|be feeling) (ill|sick|bad) [now]", "I would not (feel|be feeling) (ill|sick|bad) [now] if I had not eaten so much", "If I had not eaten so much I would not (feel|be feeling) (ill|sick|bad|unwell) [now]", "If he had not eaten so much he would not (feel|be feeling) (ill|sick|bad|unwell) [now]", "If she had not eaten so much she would not (feel|be feeling) (ill|sick|bad|unwell) [now]", "If I had not eaten so much [now] I would not (feel|be feeling) (ill|sick|bad|unwell)", "If he had not eaten so much [now] he would not (feel|be feeling) (ill|sick|bad|unwell)", "If she had not eaten so much [now] she would not (feel|be feeling) (ill|sick|bad|unwell)"],
             x: "Pasado → presente: wouldn't feel now." },
           { es: "Si Pablo no fuera tan despistado, no habría perdido las llaves.", verb: "(mixed conditional)", en: "If Pablo weren't so absent-minded, he wouldn't have lost his keys.",
             alts: ["Pablo wouldn't have lost his keys if he wasn't so forgetful."],
@@ -873,7 +873,7 @@
             x: "As long as + presente (nunca will)." },
           { es: "Llévate el paraguas por si llueve.", verb: "(in case)", en: "Take your umbrella in case it rains.",
             alts: ["Take an umbrella in case it rains."],
-            pat: ["Take (your|the|an) umbrella in case it rains", "In case it rains take (your|the|an) umbrella"],
+            pat: ["Take (your|the|an) umbrella in case it rains", "In case it rains take (your|the|an) umbrella", "Take (your|the|an) umbrella (just in case|in case) it rains"],
             x: "Por si = in case + presente." },
           { es: "Iremos a la playa aunque llueva.", verb: "(even if)", en: "We will go to the beach even if it rains.",
             alts: ["Even if it rains, we'll go to the beach."],
@@ -881,7 +881,7 @@
             x: "Aunque (incluso si) = even if." },
           { es: "Te ayudaré con tal de que me invites a cenar.", verb: "(provided that)", en: "I will help you provided that you invite me to dinner.",
             alts: ["I'll help you as long as you take me out to dinner."],
-            pat: ["I will help you (provided [that]|providing [that]|as long as|so long as|on condition that) you (invite me to dinner|take me out to dinner|take me out for dinner|buy me dinner)", "(Provided [that]|Providing [that]|As long as|So long as) you (invite me to dinner|take me out to dinner|buy me dinner) I will help you"],
+            pat: ["I will help you (provided [that]|providing [that]|as long as|so long as|on condition that) you (invite me to dinner|take me out to dinner|take me out for dinner|buy me dinner)", "(Provided [that]|Providing [that]|As long as|So long as) you (invite me to dinner|take me out to dinner|buy me dinner) I will help you", "I will help you (provided [that]|providing [that]|as long as|so long as|on condition that) you (invite me for dinner|invite me out to dinner|invite me out for dinner|treat me to dinner|pay for my dinner)"],
             x: "Con tal de que = provided that / as long as." },
           { es: "Date prisa o perderemos el tren.", verb: "(or)", en: "Hurry up or we will miss the train.",
             alts: ["Hurry up, otherwise we'll miss the train."],
@@ -889,7 +889,7 @@
             x: "O / si no = or / otherwise." },
           { es: "¿Y si nadie viene a la fiesta?", verb: "(what if)", en: "What if nobody comes to the party?",
             alts: ["What if no one comes to the party?"],
-            pat: ["What (if|happens if|will we do if) (nobody|no one) comes to the party"],
+            pat: ["What (if|happens if|will we do if) (nobody|no one) comes to the party", "[And] what if (nobody|no one) comes to the party"],
             x: "¿Y si…? = What if…? + presente." },
           { es: "Suponiendo que te ofrecieran el trabajo, ¿lo aceptarías?", verb: "(supposing)", en: "Supposing they offered you the job, would you accept it?",
             alts: ["Suppose you were offered the job, would you take it?"],
@@ -897,7 +897,7 @@
             x: "Supposing + past simple, would…?" },
           { es: "¿Me prestas tu coche si te prometo que tendré cuidado?", verb: "(first conditional)", en: "Will you lend me your car if I promise to be careful?",
             alts: ["Can you lend me your car if I promise I'll be careful?"],
-            pat: ["(Will|Would|Can|Could) you lend me your car if I promise (to be careful|that I will be careful|I will be careful)"],
+            pat: ["(Will|Would|Can|Could) you lend me your car if I promise (to be careful|that I will be careful|I will be careful)", "(Will|Would|Can|Could) you lend me your car if I promise you [that] I will be careful", "(Can|Could|May) I borrow your car if I promise (to be careful|that I will be careful|I will be careful)"],
             x: "If + presente. Prestar = lend." },
           { es: "No aprobarás a menos que estudies más.", verb: "(unless)", en: "You won't pass unless you study harder.",
             alts: ["Unless you study more, you won't pass."],
@@ -985,11 +985,11 @@
         tr: [
           { es: "Ojalá tuviera un perro.", verb: "(wish)", en: "I wish I had a dog.",
             alts: ["If only I had a dog."],
-            pat: ["(I wish|If only) I had [got] a dog"],
+            pat: ["(I wish|If only) I had [got] a dog", "(I wish|If only) I had [got] a dog", "(I wish|If only) he had [got] a dog", "(I wish|If only) she had [got] a dog"],
             x: "Presente → wish + past simple." },
           { es: "Ojalá hubiera estudiado más.", verb: "(regret)", en: "I wish I had studied more.",
             alts: ["If only I had studied harder."],
-            pat: ["(I wish|If only) I had studied (more|harder)"],
+            pat: ["(I wish|If only) I had studied (more|harder)", "(I wish|If only) I had studied (more|harder)", "(I wish|If only) he had studied (more|harder)", "(I wish|If only) she had studied (more|harder)"],
             x: "Pasado → wish + past perfect." },
           { es: "Ojalá dejara de llover.", verb: "(wish)", en: "I wish it would stop raining.",
             alts: ["If only it would stop raining."],
@@ -997,7 +997,7 @@
             x: "Deseo de cambio → would." },
           { es: "Ojalá supiera hablar alemán.", verb: "(wish)", en: "I wish I could speak German.",
             alts: ["If only I spoke German."],
-            pat: ["(I wish|If only) I (could speak|spoke|knew how to speak|was able to speak|were able to speak) German"],
+            pat: ["(I wish|If only) I (could speak|spoke|knew how to speak|was able to speak|were able to speak) German", "(I wish|If only) I (could speak|spoke|knew how to speak) German", "(I wish|If only) he (could speak|spoke|knew how to speak) German", "(I wish|If only) she (could speak|spoke|knew how to speak) German"],
             x: "Capacidad → could." },
           { es: "Ojalá estuvieras aquí.", verb: "(wish)", en: "I wish you were here.",
             alts: ["If only you were here."],
@@ -1005,11 +1005,11 @@
             x: "Presente → were." },
           { es: "¿Desearías haber nacido en otra época?", verb: "(wish)", en: "Do you wish you had been born in another era?",
             alts: ["Do you ever wish you had been born in a different time?"],
-            pat: ["Do you [ever] wish you had been born in (another|a different) (era|time|age|period|century)"],
+            pat: ["Do you [ever] wish you had been born in (another|a different) (era|time|age|period|century)", "Do you [ever] wish you had been born (at|in) (another|a different) (time|era|age|period|century)", "Would you (like to have been|have liked to be) born in (another|a different) (time|era|age|period|century)"],
             x: "Pasado → had been born." },
           { es: "¿No desearías ser más alto?", verb: "(wish)", en: "Don't you wish you were taller?",
             alts: ["Do you not wish you were taller?"],
-            pat: ["Don't you wish you (were|was) taller", "Do you not wish you (were|was) taller"],
+            pat: ["Don't you wish you (were|was) taller", "Do you not wish you (were|was) taller", "Wouldn't you (like|love) to be taller"],
             x: "Presente → were." },
           { es: "¿Desea Marta haber aceptado aquel trabajo?", verb: "(regret)", en: "Does Marta wish she had accepted that job?",
             alts: ["Does Marta wish she had taken that job?"],
@@ -1017,7 +1017,7 @@
             x: "Does + wish (sin -s) + past perfect." },
           { es: "Ojalá no hubiera dicho eso.", verb: "(regret)", en: "I wish I hadn't said that.",
             alts: ["If only I hadn't said that."],
-            pat: ["(I wish|If only) I had not said that"],
+            pat: ["(I wish|If only) I had not said that", "(I wish|If only) I had not said that", "(I wish|If only) he had not said that", "(I wish|If only) she had not said that"],
             x: "Pasado → hadn't said." },
           { es: "Ojalá mi vecino no pusiera la música tan alta.", verb: "(complaint)", en: "I wish my neighbour wouldn't play his music so loud.",
             alts: ["If only my neighbour wouldn't play his music so loudly."],
@@ -1105,15 +1105,15 @@
             x: "It's time + sujeto + past simple." },
           { es: "Preferiría que vinieras mañana.", verb: "(would rather)", en: "I'd rather you came tomorrow.",
             alts: ["I would prefer you to come tomorrow."],
-            pat: ["I would rather you came tomorrow", "I would prefer (it if you came|you to come) tomorrow"],
+            pat: ["I would rather you came tomorrow", "I would prefer (it if you came|you to come) tomorrow", "I would rather you came tomorrow", "He would rather you came tomorrow", "She would rather you came tomorrow", "I would prefer (it if you came|you to come|that you came) tomorrow", "He would prefer (it if you came|you to come|that you came) tomorrow", "She would prefer (it if you came|you to come|that you came) tomorrow"],
             x: "I'd rather + otra persona + past simple." },
           { es: "Habla como si fuera el jefe.", verb: "(as if)", en: "He talks as if he were the boss.",
             alts: ["She speaks as though she was the boss."],
-            pat: ["(He|She) (talks|speaks) (as if|as though|like) (he|she) (were|was) the boss"],
+            pat: ["(He|She) (talks|speaks) (as if|as though|like) (he|she) (were|was) the boss", "(He|She) (talks|speaks) (as if|as though|like) (he|she) (were|was) (the|a) boss"],
             x: "As if + past (irreal)." },
           { es: "Si lo hubiera sabido, habría venido.", verb: "(inversion)", en: "Had I known, I would have come.",
             alts: ["Had I known it, I'd have come."],
-            pat: ["Had I known [it|that|about it] I would have come"],
+            pat: ["Had I known [it|that|about it] I would have come", "Had I known [it|that|about it] I would have come", "Had he known [it|that|about it] he would have come", "Had she known [it|that|about it] she would have come"],
             x: "Inversión: Had I known (sin if)." },
           { es: "Si necesita ayuda, llámeme.", verb: "(inversion)", en: "Should you need help, call me.",
             alts: ["Should you need any help, please call me."],
@@ -1125,7 +1125,7 @@
             x: "Would you rather + sujeto + past?" },
           { es: "¿No es hora de que busques trabajo?", verb: "(it's time)", en: "Isn't it time you looked for a job?",
             alts: ["Isn't it high time you found a job?"],
-            pat: ["Isn't it (time|high time|about time) you (looked for|found|got) a job", "Is it not (time|high time|about time) you (looked for|found|got) a job"],
+            pat: ["Isn't it (time|high time|about time) you (looked for|found|got) a job", "Is it not (time|high time|about time) you (looked for|found|got) a job", "Isn't it (time|high time|about time) (you started looking for a job|you looked for work|you found work|for you to look for a job|for you to get a job)"],
             x: "It's time + past simple." },
           { es: "¿Por qué actúa como si no nos conociera?", verb: "(as if)", en: "Why does he act as if he didn't know us?",
             alts: ["Why does she behave as though she didn't know us?"],
@@ -1133,11 +1133,11 @@
             x: "As if + past (irreal)." },
           { es: "Preferiría que no fumaras aquí.", verb: "(would rather)", en: "I'd rather you didn't smoke here.",
             alts: ["I would prefer you not to smoke here."],
-            pat: ["I would rather you did not smoke (here|in here)", "I would prefer (it if you did not smoke|you not to smoke) (here|in here)"],
+            pat: ["I would rather you did not smoke (here|in here)", "I would prefer (it if you did not smoke|you not to smoke) (here|in here)", "I would rather you did not smoke (here|in here)", "He would rather you did not smoke (here|in here)", "She would rather you did not smoke (here|in here)"],
             x: "I'd rather + didn't." },
           { es: "Si hubiera estado allí, no le habría dejado ir.", verb: "(inversion)", en: "Had I been there, I wouldn't have let him go.",
             alts: ["Had I been there, I wouldn't have let her go."],
-            pat: ["Had I been there I would not have let (him|her) go"],
+            pat: ["Had I been there I would not have let (him|her) go", "Had I been there I would not have let (him|her) (go|leave)", "Had he been there he would not have let (him|her) (go|leave)", "Had she been there she would not have let (him|her) (go|leave)"],
             x: "Inversión: Had I been… (let + infinitivo sin to)." }
         ]
       },
@@ -1193,7 +1193,7 @@
         ],
         gaps: [
           { text: "I don't have time, so I can't help you. → If I ___ time, I could help you.", hint: "have", answers: ["had"], x: "Don't have → If I had." },
-          { text: "She missed the bus because she got up late. → If she had got up earlier, she ___ the bus.", hint: "catch", answers: ["would have caught"], x: "3.er condicional." },
+          { text: "She missed the bus because she got up late. → If she had got up earlier, she ___ the bus.", hint: "catch", answers: ["would have caught", "could have caught", "might have caught"], x: "3.er condicional." },
           { text: "I'm sorry I'm not at the beach. → I wish I ___ at the beach.", hint: "be", answers: ["were", "was"], x: "Wish + were." },
           { text: "Be careful or you'll fall. → You'll fall ___ you're careful.", hint: "if not", answers: ["unless"], x: "Or → unless." },
           { text: "I didn't know you were in hospital, so I didn't visit you. → ___ I known you were in hospital, I would have visited you.", hint: "inversion", answers: ["had"], x: "Inversión: Had I known." },
@@ -1226,7 +1226,7 @@
             x: "In case + presente." },
           { es: "I regret missing the concert.", verb: "(I wish…)", en: "I wish I had gone to the concert.",
             alts: ["I wish I hadn't missed the concert."],
-            pat: ["I wish I had (gone to|been at|seen|attended) the concert", "I wish I had not missed the concert"],
+            pat: ["I wish I had (gone to|been at|seen|attended) the concert", "I wish I had not missed the concert", "I wish I had been (to|able to go to) the concert"],
             x: "Arrepentimiento → wish + past perfect." },
           { es: "Imagine you met a famous actor. What would you say?", verb: "(Supposing…)", en: "Supposing you met a famous actor, what would you say?",
             alts: ["Supposing you met a famous actor, what would you say to him?"],
@@ -1293,7 +1293,7 @@
         ],
         gaps: [
           { text: "If it ___ tomorrow, we'll cancel the trip.", hint: "snow", answers: ["snows"], x: "1.er condicional: if + presente." },
-          { text: "If I had more time, I ___ a new language.", hint: "learn", answers: ["would learn", "could learn"], x: "2.º condicional." },
+          { text: "If I had more time, I ___ a new language.", hint: "learn", answers: ["would learn", "could learn", "might learn"], x: "2.º condicional." },
           { text: "We would have won if we ___ harder.", hint: "try", answers: ["had tried"], x: "3.er condicional." },
           { text: "I wish I ___ to the beach yesterday.", hint: "go", answers: ["had gone"], x: "Wish + past perfect." },
           { text: "Take a jacket in case it ___ cold.", hint: "get", answers: ["gets"], x: "In case + presente." },
@@ -1310,7 +1310,7 @@
             x: "Verdad general: present + present." },
           { es: "Si me toca la lotería, me compraré una casa.", verb: "(first conditional)", en: "If I win the lottery, I will buy a house.",
             alts: ["I'll buy a house if I win the lottery."],
-            pat: ["If I win the lottery I will buy a house", "I will buy a house if I win the lottery"],
+            pat: ["If I win the lottery I will buy a house", "I will buy a house if I win the lottery", "If I win the lottery I (will|am going to) buy (myself a house|a house)"],
             x: "If + presente, will." },
           { es: "Si fuera tú, hablaría con ella.", verb: "(second conditional)", en: "If I were you, I would talk to her.",
             alts: ["I'd speak to her if I were you."],
@@ -1322,7 +1322,7 @@
             x: "If + past perfect, would have + participio." },
           { es: "Ojalá viviera cerca del mar.", verb: "(wish)", en: "I wish I lived near the sea.",
             alts: ["If only I lived by the sea."],
-            pat: ["(I wish|If only) I lived (near|by|next to|close to) the (sea|coast|beach|seaside)"],
+            pat: ["(I wish|If only) I lived (near|by|next to|close to) the (sea|coast|beach|seaside)", "(I wish|If only) I lived (near|by|next to|close to) the (sea|coast|beach|seaside)", "(I wish|If only) he lived (near|by|next to|close to) the (sea|coast|beach|seaside)", "(I wish|If only) she lived (near|by|next to|close to) the (sea|coast|beach|seaside)"],
             x: "Wish + past simple." },
           { es: "¿Qué harías si vieras un fantasma?", verb: "(second conditional)", en: "What would you do if you saw a ghost?",
             alts: ["If you saw a ghost, what would you do?"],
@@ -1330,7 +1330,7 @@
             x: "If + past simple, would." },
           { es: "¿Me avisarás si llegas tarde?", verb: "(first conditional)", en: "Will you let me know if you are late?",
             alts: ["Will you tell me if you're going to be late?"],
-            pat: ["Will you (let me know|tell me|warn me|text me|call me) if you (are|are going to be|arrive|get there|get here) late"],
+            pat: ["Will you (let me know|tell me|warn me|text me|call me) if you (are|are going to be|arrive|get there|get here) late", "Will you (let me know|tell me|warn me|text me|call me) if you (are|are going to be|arrive|get there|get here|are running) late"],
             x: "If + presente (nunca will be)." },
           { es: "¿Estarías aquí ahora si no hubieras perdido el tren?", verb: "(mixed conditional)", en: "Would you be here now if you hadn't missed the train?",
             alts: ["If you hadn't missed the train, would you be here now?"],
@@ -1342,8 +1342,153 @@
             x: "Unless + presente afirmativo." },
           { es: "Ojalá no hubiera comido tanto.", verb: "(regret)", en: "I wish I hadn't eaten so much.",
             alts: ["If only I hadn't eaten so much."],
-            pat: ["(I wish|If only) I had not eaten so much"],
+            pat: ["(I wish|If only) I had not eaten so much", "(I wish|If only) I had not eaten so much", "(I wish|If only) he had not eaten so much", "(I wish|If only) she had not eaten so much"],
             x: "Arrepentimiento → hadn't eaten." }
+        ]
+      },
+      /* MÓDULO OPCIONAL (optional: true): sale aparte en el panel y no cuenta
+         para el informe final, los "passed" ni el resultado del alumno. */
+      {
+        id: "adv", title: "⭐ Advanced Conditionals (C1–C2)", short: "Advanced", icon: "fa-star-half-stroke", trMode: "join", optional: true,
+        desc: "But for, were it not for, inversion, mixed conditionals, would sooner, as though",
+        how: {"1": ["Read the sentence and choose <strong>one of the four options</strong>. The order changes every time.", "Ask yourself two things: <strong>what time</strong> is each half of the sentence about, and is there an <strong>if</strong> or an <strong>inversion</strong>?", "You need <strong>90%</strong> to pass this level."], "2": ["Write <strong>only the missing word(s)</strong>. In brackets you get a clue: a verb to put in the right form, <span class=\"font-mono text-amber-400\">(inversion)</span> or the meaning of the word you need.", "If the clue says <strong>one word</strong>, write only one.", "Contractions are accepted and capital letters do not matter.", "You need <strong>80%</strong> to pass this level."], "3": ["Rewrite the sentence with the <strong>same meaning</strong>, as in the Cambridge C1 and C2 exams.", "Use the <strong>KEY WORD</strong> exactly as it is given, and start with the words in brackets.", "Write the <strong>whole sentence</strong>, not only the part that changes.", "Capital letters, punctuation, contractions and British or American spelling do not matter. Tenses, word order and spelling do.", "You need <strong>80%</strong> to pass this level."]},
+        theory: `
+          <h2 class="text-3xl md:text-4xl font-black text-violet-300 mb-3">⭐ Advanced Conditionals & Unreal Past (C1–C2)</h2>
+          <p class="text-slate-200 text-lg md:text-2xl mb-6 leading-relaxed">This module is <strong>optional</strong>: it does not count towards your final report. It takes the ideas from modules 4, 5, 6 and 7 to C1–C2 level, so make sure you know those first.</p>
+          <div class="space-y-5">
+            <div class="bg-slate-950 p-5 md:p-7 rounded-3xl border-2 border-slate-800">
+              <h3 class="text-amber-400 font-black text-xl md:text-2xl mb-3">🛟 But for / were it not for = without this…</h3>
+              <p class="text-base md:text-xl text-slate-200 mb-3">All of these are followed by a <strong>noun</strong>, and they say that one thing changes everything.</p>
+              <div class="overflow-x-auto">
+                <table class="w-full text-base md:text-xl text-slate-300">
+                  <thead class="text-xs md:text-base md:uppercase text-slate-400 border-b-2 border-slate-700"><tr><th class="px-1 py-2 md:p-3 text-left"></th><th class="px-1 py-2 md:p-3 text-left">Structure</th><th class="px-1 py-2 md:p-3 text-left">Example</th></tr></thead>
+                  <tbody class="divide-y divide-slate-800">
+                    <tr><td class="px-1 py-2 md:p-3 align-top"><strong class="text-indigo-300">present</strong></td><td class="px-1 py-2 md:p-3 align-top">if it weren’t for<br>were it not for</td><td class="px-1 py-2 md:p-3 align-top"><u>Were it not for</u> the noise, this flat would be perfect.</td></tr>
+                    <tr><td class="px-1 py-2 md:p-3 align-top"><strong class="text-indigo-300">past</strong></td><td class="px-1 py-2 md:p-3 align-top">if it hadn’t been for<br>had it not been for</td><td class="px-1 py-2 md:p-3 align-top"><u>Had it not been for</u> your help, we would have failed.</td></tr>
+                    <tr><td class="px-1 py-2 md:p-3 align-top"><strong class="text-indigo-300">both</strong></td><td class="px-1 py-2 md:p-3 align-top">but for</td><td class="px-1 py-2 md:p-3 align-top"><u>But for</u> your help, we would have failed. · <u>But for</u> the noise, it would be perfect.</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            <div class="bg-emerald-950/40 p-5 md:p-7 rounded-3xl border-2 border-emerald-500/50">
+              <h3 class="text-emerald-300 font-black text-xl md:text-2xl mb-3">🎩 Inversion: conditionals without if</h3>
+              <div class="overflow-x-auto">
+                <table class="w-full text-base md:text-xl text-slate-300">
+                  <thead class="text-xs md:text-base md:uppercase text-slate-400 border-b-2 border-slate-700"><tr><th class="px-1 py-2 md:p-3 text-left">With if</th><th class="px-1 py-2 md:p-3 text-left">Formal, without if</th><th class="px-1 py-2 md:p-3 text-left">Meaning</th></tr></thead>
+                  <tbody class="divide-y divide-slate-800">
+                    <tr><td class="px-1 py-2 md:p-3 align-top">If you <u>need</u> anything…</td><td class="px-1 py-2 md:p-3 align-top"><strong class="text-emerald-300">Should you need</strong> anything…</td><td class="px-1 py-2 md:p-3 align-top">real, but not very likely; polite</td></tr>
+                    <tr><td class="px-1 py-2 md:p-3 align-top">If you <u>accepted</u>…</td><td class="px-1 py-2 md:p-3 align-top"><strong class="text-emerald-300">Were you to accept</strong>…</td><td class="px-1 py-2 md:p-3 align-top">remote or tentative</td></tr>
+                    <tr><td class="px-1 py-2 md:p-3 align-top">If I <u>were</u> in charge…</td><td class="px-1 py-2 md:p-3 align-top"><strong class="text-emerald-300">Were I</strong> in charge…</td><td class="px-1 py-2 md:p-3 align-top">unreal present</td></tr>
+                    <tr><td class="px-1 py-2 md:p-3 align-top">If I <u>had known</u>…</td><td class="px-1 py-2 md:p-3 align-top"><strong class="text-emerald-300">Had I known</strong>…</td><td class="px-1 py-2 md:p-3 align-top">unreal past</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="text-base md:text-xl text-slate-300 mt-3">The negative is never contracted, and <em>not</em> goes <strong>after the subject</strong>: <u>Had we not brought</u> a map… (not: <s>Hadn’t we brought</s>)</p>
+              <p class="text-base md:text-xl text-slate-300">After <em>should</em> the verb is a bare infinitive: Should the alarm <u>sound</u>… (not: <s>sounds</s>)</p>
+            </div>
+            <div class="bg-sky-950/30 p-5 md:p-7 rounded-3xl border-2 border-sky-500/40">
+              <h3 class="text-sky-300 font-black text-xl md:text-2xl mb-3">🔀 Mixed conditionals: find the time of each half</h3>
+              <div class="overflow-x-auto">
+                <table class="w-full text-base md:text-xl text-slate-300">
+                  <thead class="text-xs md:text-base md:uppercase text-slate-400 border-b-2 border-slate-700"><tr><th class="px-1 py-2 md:p-3 text-left">Condition</th><th class="px-1 py-2 md:p-3 text-left">Result</th><th class="px-1 py-2 md:p-3 text-left">Example</th></tr></thead>
+                  <tbody class="divide-y divide-slate-800">
+                    <tr><td class="px-1 py-2 md:p-3 align-top">past</td><td class="px-1 py-2 md:p-3 align-top">present</td><td class="px-1 py-2 md:p-3 align-top">If I <u>had taken</u> that job, I <u>would be living</u> in London now.</td></tr>
+                    <tr><td class="px-1 py-2 md:p-3 align-top">always true</td><td class="px-1 py-2 md:p-3 align-top">past</td><td class="px-1 py-2 md:p-3 align-top">If he <u>weren’t</u> so careless, he <u>wouldn’t have lost</u> the tickets yesterday.</td></tr>
+                    <tr><td class="px-1 py-2 md:p-3 align-top">future plan</td><td class="px-1 py-2 md:p-3 align-top">future</td><td class="px-1 py-2 md:p-3 align-top">If I <u>weren’t flying</u> tomorrow, I <u>would come</u> to your party.</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="text-base md:text-xl text-slate-300 mt-3">Look for the time words: <em>now, today, yesterday, at the time, last week</em>.</p>
+            </div>
+            <div class="bg-slate-950 p-5 md:p-7 rounded-3xl border-2 border-slate-800">
+              <h3 class="text-amber-400 font-black text-xl md:text-2xl mb-3">🔑 Alternatives to if</h3>
+              <ul class="space-y-2 text-base md:text-xl text-slate-300">
+                <li><strong class="text-indigo-300">provided / providing (that)</strong>, <strong class="text-indigo-300">on condition that</strong> = only if. <em>On condition that</em> sounds like an agreement: They lent us the hall <u>on condition that</u> we left it spotless.</li>
+                <li><strong class="text-indigo-300">assuming (that)</strong> = I accept it as true and plan from there: <u>Assuming</u> the trains are running, we’ll be there by noon.</li>
+                <li><strong class="text-indigo-300">supposing / suppose</strong> = let’s imagine: <u>Supposing</u> they said no, what would you do?</li>
+                <li><strong class="text-indigo-300">if you should happen to</strong> = if by any chance: <u>If you should happen to</u> see Marta, tell her.</li>
+                <li>After all of them, no <em>will</em> for the condition: provided that you <u>return</u> it tomorrow.</li>
+              </ul>
+            </div>
+            <div class="bg-emerald-950/40 p-5 md:p-7 rounded-3xl border-2 border-emerald-500/50">
+              <h3 class="text-emerald-300 font-black text-xl md:text-2xl mb-3">🌙 Unreal past: the finer points</h3>
+              <ul class="space-y-2 text-base md:text-xl text-slate-300">
+                <li><strong class="text-indigo-300">would sooner</strong> = would rather. Same subject: I’d sooner <u>stay</u>. Another subject: I’d sooner you <u>didn’t mention</u> it. About the past: I’d sooner you <u>had told</u> me.</li>
+                <li><strong class="text-indigo-300">it’s high / about time</strong> + past simple is a criticism: It’s high time you <u>apologised</u>. Compare: It’s time <u>to go</u> (just the right moment).</li>
+                <li><strong class="text-indigo-300">as if / as though</strong> + past = it isn’t true: He behaves as though he <u>were</u> the owner. With the present, it may be true: It looks as if it <u>is</u> going to rain.</li>
+                <li><strong class="text-indigo-300">wish / if only</strong> + <u>would</u> = I’m annoyed or I want a change: I wish you <u>would stop</u> interrupting. Not with <em>I</em>: I wish I <u>could</u>… (not: <s>I wish I would</s>)</li>
+              </ul>
+            </div>
+            <div class="bg-sky-950/30 p-5 md:p-7 rounded-3xl border-2 border-sky-500/40">
+              <h3 class="text-sky-300 font-black text-xl md:text-2xl mb-3">🎚️ Register: the same idea, three ways</h3>
+              <div class="overflow-x-auto">
+                <table class="w-full text-base md:text-xl text-slate-300">
+                  <thead class="text-xs md:text-base md:uppercase text-slate-400 border-b-2 border-slate-700"><tr><th class="px-1 py-2 md:p-3 text-left">Informal</th><th class="px-1 py-2 md:p-3 text-left">Neutral</th><th class="px-1 py-2 md:p-3 text-left">Formal</th></tr></thead>
+                  <tbody class="divide-y divide-slate-800">
+                    <tr><td class="px-1 py-2 md:p-3 align-top">If you need a hand, give me a shout.</td><td class="px-1 py-2 md:p-3 align-top">If you need any help, call me.</td><td class="px-1 py-2 md:p-3 align-top"><u>Should you require</u> any assistance, please contact us.</td></tr>
+                    <tr><td class="px-1 py-2 md:p-3 align-top">We’d have failed without you.</td><td class="px-1 py-2 md:p-3 align-top">If it hadn’t been for you, we would have failed.</td><td class="px-1 py-2 md:p-3 align-top"><u>Had it not been for</u> your support, we would have failed.</td></tr>
+                    <tr><td class="px-1 py-2 md:p-3 align-top">You can go if you’re back by ten.</td><td class="px-1 py-2 md:p-3 align-top">You can go as long as you’re back by ten.</td><td class="px-1 py-2 md:p-3 align-top">You may leave <u>on condition that</u> you return by ten.</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            <div class="bg-rose-950/30 p-5 md:p-7 rounded-3xl border-2 border-rose-500/40">
+              <h3 class="text-rose-300 font-black text-xl md:text-2xl mb-3">🇪🇸 Cuidado si traduces del español</h3>
+              <p class="text-base md:text-xl text-slate-300">«De haberlo sabido…» → ✗ Of having known → ✓ <strong>Had I known</strong>…</p>
+              <p class="text-base md:text-xl text-slate-300">«Si no fuera por…» → ✗ If it wasn’t by → ✓ <strong>If it weren’t for</strong>… / <strong>Were it not for</strong>…</p>
+              <p class="text-base md:text-xl text-slate-300">«Si no llega a ser por ti…» → ✓ <strong>But for</strong> you… / <strong>Had it not been for</strong> you…</p>
+              <p class="text-base md:text-xl text-slate-300">«Con la condición de que» → ✗ with the condition that → ✓ <strong>on condition that</strong></p>
+              <p class="text-base md:text-xl text-slate-300">«Ya va siendo hora de que pidas perdón» → ✗ It’s high time you apologise → ✓ It’s high time you <strong>apologised</strong></p>
+              <p class="text-base md:text-xl text-slate-300">«Preferiría que no lo dijeras» → ✗ I’d sooner you don’t say it → ✓ I’d sooner you <strong>didn’t</strong> say it</p>
+            </div>
+          </div>`,
+        mcq: [
+          { q: "___ your help, we would have missed the deadline.", options: ["But for", "Unless", "Despite", "Otherwise"], x: "But for + noun = if it hadn't been for…" },
+          { q: "Had it not ___ for the seat belt, she could have been killed.", options: ["been", "be", "being", "was"], x: "Had it not been for… = If it hadn't been for…" },
+          { q: "___ it not for his pension, my grandfather would struggle to pay the rent.", options: ["Were", "Had", "Would", "Should"], x: "Were it not for + noun = If it weren't for… (present)." },
+          { q: "___ you to accept the post, you would have to relocate.", options: ["Were", "Should", "Had", "If"], x: "Were + subject + to-infinitive: a remote or tentative possibility." },
+          { q: "Should the alarm ___, leave the building immediately.", options: ["sound", "sounds", "sounded", "to sound"], x: "Should + subject + bare infinitive (no -s)." },
+          { q: "___ the contract not been signed, we would be free to negotiate now.", options: ["Had", "Were", "Should", "If"], x: "Had + subject + not + past participle. Past condition, present result." },
+          { q: "Which sentence is correct?", options: ["Had we not brought a map, we would be lost now.", "Hadn't we brought a map, we would be lost now.", "Had we not bring a map, we would be lost now.", "If had we not brought a map, we would be lost now."], x: "In inversion, not goes after the subject and is never contracted." },
+          { q: "If I had taken that job, I ___ in London now.", options: ["would be living", "would have been living", "will be living", "had been living"], x: "Past condition → present result: would be + -ing." },
+          { q: "If she weren't so stubborn, she ___ our advice last week.", options: ["would have taken", "would take", "took", "will have taken"], x: "Permanent characteristic → past result: would have taken." },
+          { q: "They agreed to lend us the hall ___ we left it spotless.", options: ["on condition that", "on the condition to", "in condition that", "under condition that"], x: "The fixed expression is on condition that." },
+          { q: "___ the trains are running, we should be there by noon.", options: ["Assuming", "Unless", "Otherwise", "But for"], x: "Assuming (that) = accepting as true that…" },
+          { q: "I'd sooner you ___ this to anyone.", options: ["didn't mention", "don't mention", "won't mention", "wouldn't mention"], x: "Would sooner / would rather + another subject + past simple." },
+          { q: "He speaks as though he ___ the whole book, but he hasn't even opened it.", options: ["had read", "will read", "would read", "reads"], x: "Unreal and earlier in time: as though + past perfect." },
+          { q: "It's high time the government ___ something about housing.", options: ["did", "will do", "would do", "to do"], x: "It's high time + subject + past simple: it should have happened already." },
+          { q: "If you ___ to see Marta, could you give her this?", options: ["should happen", "would happen", "will happen", "had happened"], x: "If you should happen to… = if by any chance." },
+          { q: "If only I ___ to you at the time! Now it's too late.", options: ["had listened", "listened", "would listen", "have listened"], x: "Regret about the past: if only + past perfect." }
+        ],
+        gaps: [
+          { text: "___ for your quick thinking, the fire would have spread.", hint: "one word", answers: ["but"], x: "But for + noun = without." },
+          { text: "___ it not been for the scholarship, he couldn't have gone to university.", hint: "inversion", answers: ["had"], x: "Had it not been for + noun (past)." },
+          { text: "If it ___ for the noise, this flat would be perfect.", hint: "be · negative", answers: ["weren't", "were not", "wasn't", "was not"], x: "If it weren't for + noun (present)." },
+          { text: "___ the company to go bankrupt, hundreds of jobs would be lost.", hint: "inversion", answers: ["were"], x: "Were + subject + to-infinitive." },
+          { text: "___ anything go wrong, contact me at once.", hint: "inversion", answers: ["should"], x: "Should + subject + bare infinitive: go, not goes." },
+          { text: "You may use the lab, ___ that you clean up afterwards.", hint: "condition · one word", answers: ["provided", "providing"], x: "Provided / providing (that) = only if." },
+          { text: "___ that the forecast is right, we'll need chains for the car.", hint: "accepting it as true · one word", answers: ["assuming", "supposing", "presuming"], x: "Assuming (that) + present." },
+          { text: "If they had left on time, they ___ on the beach right now.", hint: "lie", answers: ["would be lying", "could be lying", "might be lying"], x: "Past condition → action in progress now: would be lying (lie → lying)." },
+          { text: "If I ___ afraid of heights, I would have gone up the tower with you yesterday.", hint: "be · negative", answers: ["weren't", "were not", "wasn't", "was not"], x: "General fact → past result: If I weren't…" },
+          { text: "If I ___ to Rome tomorrow, I'd come to your party.", hint: "fly · negative", answers: ["weren't flying", "were not flying", "wasn't flying", "was not flying"], x: "Unreal version of a fixed plan (I'm flying tomorrow): past continuous." },
+          { text: "You lied to me. I'd sooner you ___ me the truth.", hint: "tell", answers: ["had told"], x: "About the past: would sooner + subject + past perfect." },
+          { text: "It's about time you ___ responsibility for your actions.", hint: "take", answers: ["took"], x: "It's about time + subject + past simple." },
+          { text: "She treats me as if I ___ a child, and I'm forty!", hint: "be", answers: ["were", "was"], x: "Unreal present: as if + were / was." },
+          { text: "I wish you ___ interrupting me. It's really annoying.", hint: "stop", answers: ["would stop"], x: "Complaint about somebody's behaviour: wish + would." }
+        ],
+        tr: [
+          { key: "BUT", es: "We only survived because of the lifeboat.", verb: "(But for…)", en: "But for the lifeboat, we wouldn't have survived.", alts: ["But for the lifeboat, we would have died."], pat: ["But for the lifeboat we (would|could) not have survived", "But for the lifeboat we would have (died|drowned)"], x: "But for + noun, + would have + past participle." },
+          { key: "HAD", es: "I'm not in trouble now, thanks to your brother's help.", verb: "(Had it…)", en: "Had it not been for your brother's help, I would be in trouble now.", alts: ["Had it not been for your brother, I would be in trouble now."], pat: ["Had it not been for (your brother|your brother's help|the help of your brother) I would [now] be in trouble [now]"], x: "Had it not been for + noun: past cause, present result." },
+          { key: "SHOULD", es: "If you need a refund, keep your receipt.", verb: "(Should you…)", en: "Should you need a refund, keep your receipt.", alts: ["Should you require a refund, keep your receipt."], pat: ["Should you (need|want|require) a refund [please] keep (your|the) receipt"], x: "If you need → Should you need." },
+          { key: "WERE", es: "If they offered me the post, I would turn it down.", verb: "(Were they…)", en: "Were they to offer me the post, I would turn it down.", alts: [], pat: ["Were they to offer me the (post|job) I would (turn it down|refuse it|reject it|decline it)"], x: "Were + subject + to-infinitive." },
+          { key: "KNOWN", es: "I wasn't told about the strike, so I went to the station.", verb: "(Had I…)", en: "Had I known about the strike, I wouldn't have gone to the station.", alts: [], pat: ["Had I known (about|of) the strike I would not have gone to the station", "Had I known [that] there was a strike I would not have gone to the station"], x: "Had + subject + participle, + wouldn't have + participle." },
+          { key: "WOULD", es: "She didn't study law, so she isn't a judge today.", verb: "(If she…)", en: "If she had studied law, she would be a judge today.", alts: [], pat: ["If she had studied law she would be a judge (today|now)"], x: "Mixed: past condition → present result." },
+          { key: "CARELESS", es: "He lost the tickets yesterday because he never pays attention to his things.", verb: "(If he…)", en: "If he weren't so careless, he wouldn't have lost the tickets yesterday.", alts: ["If he wasn't careless, he wouldn't have lost the tickets yesterday."], pat: ["If he (were|was) not [so] careless [with his things] he would not have lost the tickets yesterday"], x: "Mixed: general characteristic → past result." },
+          { key: "CONDITION", es: "You can borrow the camera, but you must return it tomorrow.", verb: "(You can borrow the camera on…)", en: "You can borrow the camera on condition that you return it tomorrow.", alts: ["You can borrow the camera on condition that you give it back tomorrow."], pat: ["You can borrow the camera on [the] condition [that] you (return it|give it back|bring it back) tomorrow"], x: "On condition that + present (no will)." },
+          { key: "SOONER", es: "I would prefer you not to tell my parents.", verb: "(I would…)", en: "I would sooner you didn't tell my parents.", alts: ["I'd sooner you didn't tell my parents."], pat: ["I would sooner you did not tell my parents"], x: "Would sooner + another subject + past simple." },
+          { key: "HIGH", es: "You should have apologised by now.", verb: "(It's…)", en: "It's high time you apologised.", alts: ["It's high time you said sorry."], pat: ["It is high time (that|) you (apologised|said sorry|said you were sorry|made an apology)"], x: "It's high time + subject + past simple." },
+          { key: "ONLY", es: "I regret not learning to drive when I was young.", verb: "(If only…)", en: "If only I had learnt to drive when I was young!", alts: ["If only I had learned to drive when I was young!"], pat: ["If only I had (learnt [how] to drive|taken driving lessons) when I was young"], x: "Past regret: if only + past perfect." },
+          { key: "THOUGH", es: "He isn't the owner, but he behaves like the owner.", verb: "(He behaves as…)", en: "He behaves as though he were the owner.", alts: ["He behaves as though he was the owner."], pat: ["He behaves as though he (were|was) the owner"], x: "As though + were / was: it isn't true." }
         ]
       }
     ];
@@ -1498,7 +1643,7 @@
           }));
         } else {
           questions = def.tr.map((row, i) => ({
-            qid: `${def.id}_l3_${i}`, type: "translate", prompt: row.es, verbHint: row.verb, mode: def.trMode || "translate",
+            qid: `${def.id}_l3_${i}`, type: "translate", prompt: row.es, verbHint: row.verb, mode: def.trMode || "translate", key: row.key || "",
             answers: [row.en].concat((row.alts || []).slice(0, 2)),   // lo que ve el alumno
             alts: expandAnswers(row.alts || []), pat: row.pat || null,   // solo para corregir (L3-ENGINE)
             x: row.x
@@ -1507,7 +1652,7 @@
         MODULES.push({
           id: `${def.id}_l${lv.n}`, moduleId: def.id, moduleIndex: mi, level: lv.n,
           type: lv.type, icon: def.icon, levelIcon: lv.icon, levelName: lv.name,
-          chip: lv.chip, how: lv.how, levelTag: lv.tag,
+          chip: lv.chip, how: (def.how && def.how[lv.n]) || lv.how, levelTag: lv.tag, optional: !!def.optional,
           title: `${def.title} \u00b7 ${lv.name.split(" \u00b7 ")[1]}`,
           moduleTitle: def.title, short: `${def.short} ${lv.tag}`,
           theory: def.theory, moduleDesc: def.desc, trMode: def.trMode || "translate",
@@ -1517,15 +1662,18 @@
             : (lv.type === "gap"
               ? `${def.gaps.length} sentences \u00b7 write the missing word(s).`
               : (def.trMode === "join"
-                ? `${def.tr.length} sentences \u00b7 rewrite them starting with the words in brackets.`
+                ? `${def.tr.length} sentences \u00b7 ${def.optional ? "rewrite them with the key word" : "rewrite them starting with the words in brackets"}.`
                 : `${def.tr.length} sentences \u00b7 write them in English. You choose the tenses.`))
         });
       });
     });
 
+    const CORE_MODULES = MODULES.filter(m => !m.optional);       // los que cuentan
+    const OPTIONAL_MODULES = MODULES.filter(m => m.optional);    // los opcionales (C1-C2)
+
     function passMark(mod) { return (mod && mod.pass) || PASS_THRESHOLD; }
     function passMarkOf(modId) { return passMark(MODULES.find(m => m.id === modId)); }
-    function modulesOfLevel(n) { return MODULES.filter(m => m.level === n); }
+    function modulesOfLevel(n) { return CORE_MODULES.filter(m => m.level === n); }
 
     /* ============================================================
        CHECKING
@@ -2116,9 +2264,10 @@
       }
       const join = q.mode === "join";
       return `
-        <p class="text-xs md:text-sm font-black uppercase tracking-widest text-slate-400 mb-2">${join ? "Rewrite the sentence \u00b7 start with the words in brackets" : "Translate into English"}</p>
+        <p class="text-xs md:text-sm font-black uppercase tracking-widest text-slate-400 mb-2">${q.key ? "Rewrite the sentence \u00b7 use the key word and start with the words in brackets" : (join ? "Rewrite the sentence \u00b7 start with the words in brackets" : "Translate into English")}</p>
         <p class="text-2xl md:text-4xl font-extrabold text-white mb-4" lang="${join ? "en" : "es"}">${escapeHtml(q.prompt)}
-          <span class="text-amber-400 font-mono text-xl md:text-2xl whitespace-nowrap">${escapeHtml(q.verbHint || "")}</span></p>
+          <span class="text-amber-400 font-mono text-xl md:text-2xl ${q.key ? "" : "whitespace-nowrap"}">${escapeHtml(q.verbHint || "")}</span></p>
+        ${q.key ? `<p class="mb-4"><span class="inline-block px-4 py-2 rounded-xl bg-violet-500/20 border border-violet-400/50 text-violet-200 font-black tracking-widest text-lg md:text-2xl">KEY WORD: ${escapeHtml(q.key)}</span></p>` : ""}
         <input type="text" id="ans_0" class="quiz-input gap-input wide text-lg md:text-2xl" placeholder="${join ? "Write ONE sentence in English" : "Write the whole sentence in English"}" ${inp}>`;
     }
 
@@ -2144,7 +2293,7 @@
     function questionPromptText(q) {
       if (q.type === "gap") return `${q.text.replace(/_{3,}/g, "______")} (${q.hint})`;
       if (q.type === "mcq") return q.text;
-      return q.prompt;
+      return q.key ? `${q.prompt} [${q.key}] ${q.verbHint}` : q.prompt;
     }
 
     function modelAnswer(q) {
@@ -2186,11 +2335,19 @@
        ============================================================ */
     function buildLesson(mod) {
       const ejemplos = {
-        mcq: `<p class="text-base md:text-xl text-slate-300">If it ______ tomorrow, we'll stay at home.</p>
+        mcq: mod.optional ? `<p class="text-base md:text-xl text-slate-300">______ I known, I would have come.</p>
+              <p class="mt-2 text-base md:text-xl text-slate-200">You choose: <strong class="text-emerald-300">Had</strong> (not <em>If</em>, <em>Were</em> or <em>Should</em>).</p>`
+          : `<p class="text-base md:text-xl text-slate-300">If it ______ tomorrow, we'll stay at home.</p>
               <p class="mt-2 text-base md:text-xl text-slate-200">You choose: <strong class="text-emerald-300">rains</strong> (y no <em>will rain</em>, <em>rained</em> ni <em>would rain</em>).</p>`,
-        gap: `<p class="text-base md:text-xl text-slate-300">If I ______ a car, I would drive to work. <span class="font-mono text-amber-400">(have)</span></p>
+        gap: mod.optional ? `<p class="text-base md:text-xl text-slate-300">______ you need any help, call me. <span class="font-mono text-amber-400">(inversion)</span></p>
+              <p class="mt-2 text-base md:text-xl text-slate-200">You write only: <strong class="text-emerald-300">Should</strong></p>`
+          : `<p class="text-base md:text-xl text-slate-300">If I ______ a car, I would drive to work. <span class="font-mono text-amber-400">(have)</span></p>
               <p class="mt-2 text-base md:text-xl text-slate-200">You write only: <strong class="text-emerald-300">had</strong></p>`,
-        translate: mod.trMode === "join"
+        translate: mod.optional
+          ? `<p class="text-base md:text-xl text-slate-300">We won because you helped us. <span class="font-mono text-amber-400">(But for\u2026)</span></p>
+              <p class="mt-2 text-base md:text-xl text-slate-300">KEY WORD: <strong class="text-violet-200">BUT</strong></p>
+              <p class="mt-2 text-base md:text-xl text-slate-200">You write: <strong class="text-emerald-300">But for your help, we wouldn\u2019t have won.</strong></p>`
+          : mod.trMode === "join"
           ? `<p class="text-base md:text-xl text-slate-300">I don't have a car, so I can't drive to work. <span class="font-mono text-amber-400">(If I\u2026)</span></p>
               <p class="mt-2 text-base md:text-xl text-slate-200">You write: <strong class="text-emerald-300">If I had a car, I could drive to work.</strong></p>
               <p class="mt-2 text-base md:text-lg text-slate-400">Start with the words in brackets: what is real becomes unreal (don\u2019t have \u2192 had).</p>`
@@ -2202,7 +2359,7 @@
         ${mod.theory}
         <div class="bg-slate-950 p-5 md:p-7 rounded-3xl border-2 border-slate-800 mt-8">
           <h3 class="text-xl md:text-2xl font-black text-white mb-3">
-            <i class="fa-solid ${mod.levelIcon} text-emerald-400 mr-2"></i>${mod.levelName}</h3>
+            <i class="fa-solid ${mod.levelIcon} text-emerald-400 mr-2"></i>${mod.optional && mod.level === 3 ? "Level 3 · Key word transformations" : mod.levelName}</h3>
           <ul class="list-disc list-inside space-y-2 text-base md:text-xl text-slate-300">
             ${mod.how.map(li => `<li>${li}</li>`).join("")}
           </ul>
@@ -2505,7 +2662,7 @@
           <p class="text-sm md:text-base text-slate-300 leading-relaxed mb-2">${mod.desc}</p>
           <p class="text-xs text-slate-500 mb-4 italic">${preview}\u2026</p>
           <div class="flex flex-wrap gap-2 mb-5 text-xs font-black">
-            <span class="px-3 py-1 rounded-lg border ${mod.chip}">${mod.levelTag} \u00b7 ${TYPES[mod.type].label}</span>
+            <span class="px-3 py-1 rounded-lg border ${mod.chip}">${mod.levelTag} \u00b7 ${mod.optional && mod.type === "translate" ? "Key word" : TYPES[mod.type].label}</span>
             <span class="px-3 py-1 rounded-lg bg-slate-800 text-slate-300 border border-slate-700">${mod.size} questions</span>
             <span class="px-3 py-1 rounded-lg bg-slate-800 text-slate-300 border border-slate-700">Pass: ${passMark(mod)}%</span>
           </div>
@@ -2546,6 +2703,22 @@
         });
         grid.appendChild(section);
       });
+      if (!OPTIONAL_MODULES.length) return;
+      const extra = document.createElement("section");
+      extra.id = "optionalModules";
+      extra.className = "space-y-5 bg-violet-950/20 border-2 border-violet-500/40 rounded-3xl p-5 md:p-7";
+      extra.innerHTML = `
+        <div>
+          <h3 class="text-2xl md:text-3xl font-black text-white">\u2b50 Advanced \u00b7 C1\u2013C2 <span class="inline-block align-middle ml-2 px-3 py-1 rounded-lg bg-violet-500/20 border border-violet-400/50 text-violet-200 text-xs md:text-sm uppercase tracking-widest">Optional</span></h3>
+          <p class="text-sm md:text-base text-slate-300 mt-2">For students who want more. It does <strong>not</strong> count towards your final report.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>`;
+      const extraGrid = extra.querySelector("div.grid");
+      OPTIONAL_MODULES.forEach(mod => {
+        const best = scoresByModule ? scoresByModule[mod.id] : null;
+        extraGrid.appendChild(buildModuleCard(mod, best === undefined ? null : best));
+      });
+      grid.appendChild(extra);
     }
 
     function renderModules() {
@@ -2671,7 +2844,7 @@
       document.getElementById("quizTypeBadge").innerHTML = `
         <div class="flex flex-wrap justify-between items-center gap-3">
           <span class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border ${t.badge} text-sm md:text-base font-black uppercase tracking-wider">
-            <i class="fa-solid ${q.mode === "join" ? "fa-shuffle" : t.icon}"></i> ${q.mode === "join" ? "Rephrasing" : t.label}
+            <i class="fa-solid ${q.mode === "join" ? "fa-shuffle" : t.icon}"></i> ${q.key ? "Key word" : (q.mode === "join" ? "Rephrasing" : t.label)}
           </span>
           <span class="text-sm md:text-base font-black text-emerald-400">\u2714 ${currentScore} / ${currentQuestionIdx} correct</span>
         </div>`;
@@ -2860,7 +3033,7 @@
           <div class="bg-rose-950/40 border-2 border-rose-500/50 rounded-2xl p-5 md:p-6 text-left space-y-2">
             <p class="text-rose-200 text-lg md:text-xl font-black"><i class="fa-solid fa-rotate-right"></i> You have to try again!</p>
             <p class="text-slate-200 text-base md:text-lg">You got <strong>${currentScore} out of ${total}</strong>${retryRound > 1 ? ` (round ${retryRound})` : ""}. You need <strong class="text-amber-300">at least ${passMark(mod)}% (${Math.ceil(total * passMark(mod) / 100)} out of ${total})</strong> to pass.
-            Remember: <strong>for your work to count, you must pass every level of every module</strong>.</p>
+            ${mod.optional ? "This module is <strong>optional</strong>: it does not change your final report." : "Remember: <strong>for your work to count, you must pass every level of every module</strong>."}</p>
             <p class="text-amber-200 text-base md:text-lg font-bold">🎯 You do not need to start again: you can repeat <strong>only the ${total - currentScore} question${total - currentScore === 1 ? "" : "s"} you got wrong</strong>. The ones you got right are kept.</p>
             <p class="text-slate-300 text-base md:text-lg">Read the theory again, look at your mistakes below and have another go. You can do it! 💪
             When you pass, take a screenshot of your result and send it to your teacher through Google Classroom.</p>
@@ -2991,33 +3164,44 @@
           }
           });
         });
+        // módulo opcional: se enseña si se ha hecho, pero no suma ni resta
+        OPTIONAL_MODULES.forEach((mod, i) => {
+          const list = records.filter(r => r && r.moduleId === mod.id);
+          if (!list.length) return;
+          const top = Math.max(...list.map(r => Number(r.score) || 0));
+          breakdownHtml += `
+            <div class="flex justify-between items-center bg-violet-950/30 p-4 rounded-xl border border-violet-500/40 text-sm md:text-base">
+              <span class="font-extrabold text-white">${mod.moduleTitle} \u00b7 ${mod.levelTag} <span class="text-violet-300 text-xs font-bold">optional</span></span>
+              <span class="font-black ${top >= passMark(mod) ? "text-emerald-400" : "text-slate-300"}">${top}%</span>
+            </div>`;
+        });
 
-        if (completedCount < MODULES.length) {
+        if (completedCount < CORE_MODULES.length) {
           container.innerHTML = `
             ${studentStrip()}
             <div class="text-center py-4 space-y-4">
               <div class="w-16 h-16 mx-auto rounded-full bg-amber-500/20 text-amber-400 flex items-center justify-center text-3xl border-2 border-amber-500/40"><i class="fa-solid fa-triangle-exclamation"></i></div>
               <h3 class="text-2xl font-black text-white">Incomplete</h3>
-              <p class="text-slate-300 text-base md:text-lg max-w-md mx-auto">You have done <strong>${completedCount} of ${MODULES.length}</strong> levels (${MODULE_DEFS.length} modules \u00d7 ${LEVELS.length} levels). Pass them all to master conditionals and wishes.</p>
+              <p class="text-slate-300 text-base md:text-lg max-w-md mx-auto">You have done <strong>${completedCount} of ${CORE_MODULES.length}</strong> levels (${MODULE_DEFS.filter(d => !d.optional).length} modules \u00d7 ${LEVELS.length} levels). Pass them all to master conditionals and wishes.</p>
               <div class="space-y-2 text-left my-4">${breakdownHtml}</div>
               <button onclick="goHome()" class="no-print bg-emerald-600 text-white font-extrabold px-8 py-4 rounded-2xl text-base">Go back and continue</button>
             </div>`;
           return;
         }
 
-        const allPassed = passedCount === MODULES.length;
-        const avg = Math.round(sum / MODULES.length);
+        const allPassed = passedCount === CORE_MODULES.length;
+        const avg = Math.round(sum / CORE_MODULES.length);
         const nowStr = new Date().toLocaleString("en-GB", { dateStyle: "short", timeStyle: "short" });
         const msg = allPassed
           ? `<div class="bg-emerald-950/50 border-2 border-emerald-400/60 rounded-2xl p-5 md:p-6 text-center space-y-3">
                <div class="text-5xl">🏆🎉</div>
                <h3 class="text-2xl md:text-3xl font-black text-emerald-300">CONGRATULATIONS, ${escapeHtml(currentUser.firstName.toUpperCase())}!</h3>
-               <p class="text-slate-100 text-base md:text-xl">You have passed <strong>all ${MODULES.length} levels</strong>: you have mastered conditionals and wishes!</p>
+               <p class="text-slate-100 text-base md:text-xl">You have passed <strong>all ${CORE_MODULES.length} levels</strong>: you have mastered conditionals and wishes!</p>
                <div class="bg-amber-400/15 border-2 border-amber-400/60 rounded-xl p-4 text-amber-200 text-base md:text-xl font-bold"><i class="fa-solid fa-camera"></i> Take a <strong>SCREENSHOT</strong> of this final result and send it to your teacher through <strong>Google Classroom</strong>.</div>
              </div>`
           : `<div class="bg-rose-950/40 border-2 border-rose-500/50 rounded-2xl p-5 md:p-6 text-left space-y-2">
                <p class="text-rose-200 text-lg md:text-xl font-black"><i class="fa-solid fa-rotate-right"></i> Keep going — you're not there yet!</p>
-               <p class="text-slate-200 text-base md:text-lg">You have passed <strong>${passedCount} of ${MODULES.length}</strong> levels. Your work only counts when you pass <strong>all of them</strong>. Repeat the ones marked in red \u2014 you can do it! \ud83d\udcaa</p>
+               <p class="text-slate-200 text-base md:text-lg">You have passed <strong>${passedCount} of ${CORE_MODULES.length}</strong> levels. Your work only counts when you pass <strong>all of them</strong>. Repeat the ones marked in red \u2014 you can do it! \ud83d\udcaa</p>
              </div>`;
 
         container.innerHTML = `
@@ -3236,23 +3420,27 @@
       });
 
       return Object.values(byStudent).map(st => {
-        const moduleScores = MODULES.map(mod => {
+        const moduleScores = CORE_MODULES.map(mod => {
           const list = st.attempts.filter(a => a.moduleId === mod.id);
           return list.length ? Math.max(...list.map(a => Number(a.score) || 0)) : null;
         });
-        const moduleAttempts = MODULES.map(mod => st.attempts.filter(a => a.moduleId === mod.id).length);
+        const moduleAttempts = CORE_MODULES.map(mod => st.attempts.filter(a => a.moduleId === mod.id).length);
         const levelStats = LEVELS.map(lv => {
-          const idx = MODULES.map((m, i) => i).filter(i => MODULES[i].level === lv.n);
+          const idx = CORE_MODULES.map((m, i) => i).filter(i => CORE_MODULES[i].level === lv.n);
           const got = idx.filter(i => moduleScores[i] !== null);
-          const passed = got.filter(i => moduleScores[i] >= passMark(MODULES[i])).length;
+          const passed = got.filter(i => moduleScores[i] >= passMark(CORE_MODULES[i])).length;
           const avg = got.length ? Math.round(got.reduce((a, i) => a + moduleScores[i], 0) / got.length) : null;
           return { done: got.length, total: idx.length, passed: passed, avg: avg };
         });
+        const optionalScores = OPTIONAL_MODULES.map(mod => {
+          const list = st.attempts.filter(a => a.moduleId === mod.id);
+          return list.length ? Math.max(...list.map(a => Number(a.score) || 0)) : null;
+        });
         const completedCount = moduleScores.filter(sc => sc !== null).length;
-        const allDone = completedCount === MODULES.length;
-        const allPassed = allDone && moduleScores.every((sc, i) => sc >= passMark(MODULES[i]));
-        const finalAverage = allDone ? Math.round(moduleScores.reduce((a, sc) => a + sc, 0) / MODULES.length) : null;
-        return Object.assign({}, st, { moduleScores, moduleAttempts, levelStats, completedCount, allDone, allPassed, finalAverage });
+        const allDone = completedCount === CORE_MODULES.length;
+        const allPassed = allDone && moduleScores.every((sc, i) => sc >= passMark(CORE_MODULES[i]));
+        const finalAverage = allDone ? Math.round(moduleScores.reduce((a, sc) => a + sc, 0) / CORE_MODULES.length) : null;
+        return Object.assign({}, st, { optionalScores, moduleScores, moduleAttempts, levelStats, completedCount, allDone, allPassed, finalAverage });
       });
     }
 
@@ -3263,7 +3451,7 @@
       const avg = done.length ? Math.round(done.reduce((a, s) => a + s.finalAverage, 0) / done.length) : 0;
       document.getElementById("teacherStatsGrid").innerHTML = `
         <div class="bg-slate-900 border-2 border-slate-800 rounded-2xl p-4 text-center"><div class="text-3xl font-black text-white">${total}</div><div class="text-xs text-slate-400 font-bold uppercase mt-1">Students</div></div>
-        <div class="bg-slate-900 border-2 border-slate-800 rounded-2xl p-4 text-center"><div class="text-3xl font-black text-emerald-400">${done.length}/${total}</div><div class="text-xs text-slate-400 font-bold uppercase mt-1">Did all ${MODULES.length} levels</div></div>
+        <div class="bg-slate-900 border-2 border-slate-800 rounded-2xl p-4 text-center"><div class="text-3xl font-black text-emerald-400">${done.length}/${total}</div><div class="text-xs text-slate-400 font-bold uppercase mt-1">Did all ${CORE_MODULES.length} levels</div></div>
         <div class="bg-slate-900 border-2 border-slate-800 rounded-2xl p-4 text-center"><div class="text-3xl font-black text-emerald-400">${passed}</div><div class="text-xs text-slate-400 font-bold uppercase mt-1">Passed everything</div></div>
         <div class="bg-slate-900 border-2 border-slate-800 rounded-2xl p-4 text-center"><div class="text-3xl font-black text-amber-400">${avg}%</div><div class="text-xs text-slate-400 font-bold uppercase mt-1">Group average</div></div>`;
     }
@@ -3350,10 +3538,13 @@
 
         const avgCell = s.allDone
           ? `<span class="font-black text-white">${s.finalAverage}%</span>`
-          : `<span class="font-bold text-slate-400">${s.completedCount}/${MODULES.length}</span>`;
+          : `<span class="font-bold text-slate-400">${s.completedCount}/${CORE_MODULES.length}</span>`;
         const resultCell = !s.allDone
           ? `<span class="text-xs font-bold text-slate-500">In progress</span>`
           : (s.allPassed ? `<span class="text-xs font-black text-emerald-400">\u2705 Passed</span>` : `<span class="text-xs font-black text-rose-400">\u26a0\ufe0f Not passed</span>`);
+        const optDone = s.optionalScores.filter(sc => sc !== null).length;
+        const optPassed = s.optionalScores.filter((sc, i) => sc !== null && sc >= passMark(OPTIONAL_MODULES[i])).length;
+        const optCell = optDone ? `<span class="block text-[11px] font-bold text-violet-300 mt-1">\u2b50 Advanced ${optPassed}/${OPTIONAL_MODULES.length}</span>` : "";
         const open = teacherOpenRows.has(s.key);
 
         tr.innerHTML = `
@@ -3363,7 +3554,7 @@
           <td class="p-3 text-amber-300/80 font-mono text-xs">${escapeHtml(s.classCode || "\u2014")}</td>
           ${moduleCells}
           <td class="p-3 text-center">${avgCell}</td>
-          <td class="p-3 text-center">${resultCell}</td>
+          <td class="p-3 text-center">${resultCell}${optCell}</td>
           <td class="p-3 text-slate-400 text-xs">${escapeHtml(s.lastDateTime || "\u2014")}</td>`;
         tbody.appendChild(tr);
 
@@ -3379,15 +3570,17 @@
       const students = visibleStudents();
       const esc = v => `"${(v === null || v === undefined ? "" : String(v)).replace(/"/g, '""')}"`;
       const header = ["Name", "Surname(s)", "Group", "Class code", "Email",
-        ...MODULES.map(m => m.short + " (best %)"), ...MODULES.map(m => m.short + " (attempts)"),
-        "Average %", "Result", "Last activity"];
+        ...CORE_MODULES.map(m => m.short + " (best %)"), ...CORE_MODULES.map(m => m.short + " (attempts)"),
+        "Average %", "Result", "Last activity",
+        ...OPTIONAL_MODULES.map(m => m.short + " (optional, best %)")];
       const rows = students.map(s => [
         s.firstName, s.lastName, s.grade, s.classCode, s.email,
         ...s.moduleScores.map(v => v === null ? "" : v),
         ...s.moduleAttempts,
         s.allDone ? s.finalAverage : "",
         !s.allDone ? "In progress" : (s.allPassed ? "Passed" : "Not passed"),
-        s.lastDateTime
+        s.lastDateTime,
+        ...s.optionalScores.map(v => v === null ? "" : v)
       ]);
       const csv = "\ufeff" + [header, ...rows].map(r => r.map(esc).join(";")).join("\r\n");
       const blob = new Blob([csv], { type: "text/csv;charset=utf-8" });
